@@ -48,6 +48,7 @@ describe('getNavigation', () => {
     expect(labels(account({ role: 'admin' }))).toEqual([
       'Início',
       'Contas',
+      'Dados para pesquisa',
       'Profissionais',
       'PTS',
       'Pacientes',
@@ -117,6 +118,7 @@ describe('getNavigation', () => {
     expect(labels(account({ role: 'admin' }))).toEqual([
       'Início',
       'Contas',
+      'Dados para pesquisa',
       'Profissionais',
       'PTS',
       'Pacientes',
@@ -136,6 +138,11 @@ describe('getNavigation', () => {
     ]);
 
     expect(labels(account())).toEqual(['Início']);
+  });
+
+  it('mostra o acesso aos dados de pesquisa só para o administrador', () => {
+    expect(labels(account({ role: 'admin' }))).toContain('Dados para pesquisa');
+    expect(labels(account())).not.toContain('Dados para pesquisa');
   });
 });
 

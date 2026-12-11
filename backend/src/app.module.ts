@@ -12,6 +12,7 @@ import { NotificationsModule } from './notifications/notifications.module';
 import { ProfessionalsModule } from './professionals/professionals.module';
 import { PatientsModule } from './patients/patients.module';
 import { PtsModule } from './pts/pts.module';
+import { ResearchModule } from './research/research.module';
 import { StorageModule } from './storage/storage.module';
 import { TimelineModule } from './timeline/timeline.module';
 
@@ -42,6 +43,7 @@ import { TimelineModule } from './timeline/timeline.module';
     ProfessionalsModule,
     PatientsModule,
     PtsModule,
+    ResearchModule,
     StorageModule,
     TimelineModule,
   ],
