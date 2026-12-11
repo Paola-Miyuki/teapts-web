@@ -130,6 +130,14 @@ export function getNavigation(account: Account, currentHref: string) {
     items.push({ href: '/accounts', icon: 'accounts', label: 'Contas' });
   }
 
+  if (can(account, 'viewResearchData')) {
+    items.push({
+      href: '/admin/research',
+      icon: 'research',
+      label: 'Dados para pesquisa',
+    });
+  }
+
   if (can(account, 'viewProfessionalDirectory')) {
     items.push({
       href: '/professionals',

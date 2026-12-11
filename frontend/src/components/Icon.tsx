@@ -149,6 +149,16 @@ const glyphs = {
     </>
   ),
   activity: <path d="M3 12h4l3-8 4 16 3-8h4" />,
+  research: (
+    <>
+      <path d="M4 19V5m0 14h17" />
+      <path d="m7 15 4-4 3 2 5-6" />
+      <circle cx="7" cy="15" r="1" />
+      <circle cx="11" cy="11" r="1" />
+      <circle cx="14" cy="13" r="1" />
+      <circle cx="19" cy="7" r="1" />
+    </>
+  ),
   session: (
     <>
       <rect x="4" y="5" width="16" height="16" rx="2" />

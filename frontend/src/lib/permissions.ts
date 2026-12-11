@@ -21,6 +21,7 @@ export type PermissionAction =
   | 'viewPatientDocuments'
   | 'createProfessional'
   | 'manageAccounts'
+  | 'viewResearchData'
   | 'viewNotifications'
   | 'viewPtsList'
   | 'viewPtsProposals'
@@ -248,6 +249,8 @@ export function can(
       return admin;
     case 'manageAccounts':
       // RN032 – só o administrador lista, consulta e desativa contas.
+      return admin;
+    case 'viewResearchData':
       return admin;
     case 'viewNotifications':
       // RFNOT002 – profissional e paciente; o admin não recebe.
